@@ -1,30 +1,96 @@
-# PIXELCORE: SHARDFALL
+### PIXELCORE: SHARDFALL
 
-A real-time, top-down neon pixel action game. Choose your runner, fight through three hostile sectors, collect shards and upgrades, and take on the Core Warden. Move, strike, dash, and survive—this is an arcade action game, not a quiz or text adventure.
+A neon pixel action game made w/ Godot. Fast fights, hostile enemies, cool upgrades and 3 sectors full of chaos.
 
-## How to Play
+Pick ur runner, enter the Core, collect shards, fight enemies and take down the Core Warden. Pretty much survive or restart.
 
-Choose one of three runners and enter the Core. Enemies chase, attack from range, or hit hard up close. Keep moving, strike nearby hostiles, collect dropped shards and repair cells, and select an upgrade after each sector. Defeat the Core Warden to win. Lose all your health and the run ends—try again and beat your best score.
+### What's inside?
 
-## Runners
+* 3 playable runners w/ different stats
 
-- **Nova:** Balanced stats
-- **Byte:** Faster attacks
-- **Hex:** More health and heavier hits
+* 3 hostile sectors
 
-## Controls
+* Different enemy types
 
-- **Move:** WASD or arrow keys
-- **Strike:** Hold Space or left mouse button; attacks the nearest hostile in range
-- **Dash:** Hold Shift or right-click
-- **Choose a runner:** A/D, left/right arrows, or keys 1–3
-- **Pause:** Esc
-- **Retry after a run:** R or the on-screen retry button
+* Shards + repair cells
 
-Best played with a keyboard and mouse. Touch movement controls are not currently included.
+* Upgrades after every sector
 
-## Run in Godot
+* A final boss fight
 
-Open the project in **Godot 4.7 or newer** and run the main scene. The game also includes a Web export for browser play.
+* Local high score tracking
 
-Your best kills, best sector, and total Core breaks are saved locally on your device. The game does not require an account or network connection.
+### Pick ur runner
+
+| Runner | Stats                  |
+| ------ | ---------------------- |
+| Nova   | Balanced               |
+| Byte   | Faster attacks         |
+| Hex    | More HP + heavier hits |
+
+### Controls
+
+| Action        | Keys                |
+| ------------- | ------------------- |
+| Move          | WASD / Arrows       |
+| Attack        | Space / Left Click  |
+| Dash          | Shift / Right Click |
+| Select runner | A/D / 1, 2, 3       |
+| Pause         | ESC                 |
+| Retry         | R                   |
+
+Keyboard + mouse recommended. No touch controls rn.
+
+### Built w/
+
+* Godot 4.7+
+
+* GDScript
+
+* Neon pixel art
+
+* Desktop + Web export
+
+### Run it locally
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+* Open the project in Godot.
+
+* Import the project.
+
+* Open the main scene.
+
+* Hit Play. That's it.
+
+### Saved Stats
+
+Your best runs are saved locally:
+
+* Best kills
+
+* Best sector
+
+* Total Core breaks
+
+No login, no account, no internet needed.
+
+### Current Build
+
+Core gameplay, combat, runners, enemies, upgrades, sector progression and boss fights are included.
+
+Browser export is also available.
+
+### Project Details
+
+Name: PIXELCORE: SHARDFALL
+
+Engine: Godot
+
+Genre: Top Down Arcade Action
+
+Platforms: Desktop + Web
+
+Status: In development rn.
